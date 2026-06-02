@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Manager",
+      "email": "manager@test.com",
+      "password": "123456",
+      "role": "manager"
+    },
+    {
+      "id": 2,
+      "name": "Collaborator",
+      "email": "user@test.com",
+      "password": "123456",
+      "role": "collaborator"
+    }
+  ],
+  "projects": [
+    {
+      "name": "juancho",
+      "description": "junchogei",
+      "status": "In Progress",
+      "assignedTo": 1,
+      "id": 2
+    },
+    {
+      "name": "holas",
+      "description": "holas",
+      "status": "In Progress",
+      "assignedTo": 2,
+      "id": 3
+    },
+    {
+      "name": "holas",
+      "description": "holas",
+      "assignedTo": 1,
+      "status": "In Progress",
+      "id": 4
+    }
+  ]
+}
